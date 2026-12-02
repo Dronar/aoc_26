@@ -1,8 +1,10 @@
-mod step1;
+//mod step1;
+mod step2;
 
 fn main() {
     let data = get_input();
-    step1::run_step(data);
+    //step1::run_step(data);
+    step2::run_step(data);
 }
 
 fn get_input() -> Vec<char> {
